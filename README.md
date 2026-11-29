@@ -1,22 +1,29 @@
 # SKR Research
 
-A public workspace for documenting our open-source learning, research, and contributions. This project is in progress; this repository does not claim prior merged contributions or program eligibility.
+**We’re building a trading research platform that makes it easier to test strategies, explore ideas, and learn from reproducible research.**
 
-## What we're working on
+SKR Research is developing a practical framework for strategy research: organize experiments, make assumptions visible, compare results consistently, and help other researchers build on the work. The goal is to make strategy testing more accessible and thoughtful—not to promise returns or provide financial advice.
 
-- Identify open-source projects and issues where we can make useful contributions.
-- Research each project’s contribution guidelines and technical context before proposing changes.
-- Track our work transparently, linking proposals and merged pull requests as they happen.
-- Publish notes, experiments, and lessons that can help others contribute.
+## What we're building
 
-## Contribution log
+- A reusable framework for structuring and running strategy research.
+- Tools and workflows to test strategies and inspect their assumptions and results.
+- Reproducible research notes so others can understand, verify, and extend experiments.
+- An open development process where researchers and contributors can help shape the platform.
 
-See [CONTRIBUTIONS.md](CONTRIBUTIONS.md). Only verifiable work is recorded there. Drafts and open pull requests are not described as merged contributions.
+## Project status
+
+This project is in its early stages. The framework and platform are under development; planned capabilities are not yet completed features. We’ll document implementation, limitations, and research results as they become available.
 
 ## Contributing
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before opening an issue or pull request. Please keep research reproducible, cite sources, and do not include secrets or private information.
+We welcome contributions, research ideas, and thoughtful feedback. Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Please cite sources, keep experiments reproducible, and never include secrets or private information.
 
-## Status
+## Contribution log
 
-Early-stage. Planned research and contribution targets are not completed work. Updates will be added as work is undertaken.
+See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for verifiable public contributions. Only real issues and pull requests are recorded, and a pull request is marked merged only after the upstream repository confirms it.
+
+## Disclaimer
+
+This repository is for software development and research. Backtests and historical analyses have limitations and do not predict future performance. Nothing here is investment advice.
+
