@@ -1,29 +1,23 @@
 # SKR Research
 
-**We’re building a trading research platform that makes it easier to test strategies, explore ideas, and learn from reproducible research.**
+A research builder's workspace for a **trading research desk**: a place to frame strategy ideas, test them against historical data, and show the assumptions behind each result. The long-term goal is an open framework that other researchers can use and extend.
 
-SKR Research is developing a practical framework for strategy research: organize experiments, make assumptions visible, compare results consistently, and help other researchers build on the work. The goal is to make strategy testing more accessible and thoughtful—not to promise returns or provide financial advice.
+**Where it stands:** This repository currently contains the research direction and project documentation—not a working backtest engine or a finished platform. We're publishing the thinking as we build.
 
-## What we're building
+## What we're working toward
 
-- A reusable framework for structuring and running strategy research.
-- Tools and workflows to test strategies and inspect their assumptions and results.
-- Reproducible research notes so others can understand, verify, and extend experiments.
-- An open development process where researchers and contributors can help shape the platform.
+1. **Research brief:** define the market, instrument, timeframe, hypothesis, and conditions that would disprove it.
+2. **Data and simulation:** record data provenance and timestamps; specify signal timing, order timing, fills, fees, and slippage.
+3. **Evaluation:** compare a strategy with a simple baseline, separate development from out-of-sample evaluation, and report sensitivity to costs and parameters.
+4. **Research deck:** present the method, results, failures, and limitations in a format another person can inspect and reproduce.
 
-## Project status
+These are design goals, not implemented features. Our research notes examine [backtest integrity](research/backtest-integrity.md) and a proposed [cost-sensitivity test](research/cost-sensitivity.md). They turn published findings into questions and requirements for the framework—not claims of completed experiments. The [build roadmap](ROADMAP.md) tracks what remains to be done.
 
-This project is in its early stages. The framework and platform are under development; planned capabilities are not yet completed features. We’ll document implementation, limitations, and research results as they become available.
+## For contributors
 
-## Contributing
+If you're interested in strategy research or building the tools behind it, start with [CONTRIBUTING.md](CONTRIBUTING.md). We especially welcome feedback on the research workflow and reproducibility requirements. Verified external contributions, if any, are tracked in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
-We welcome contributions, research ideas, and thoughtful feedback. Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes. Please cite sources, keep experiments reproducible, and never include secrets or private information.
+## Boundaries
 
-## Contribution log
-
-See [CONTRIBUTIONS.md](CONTRIBUTIONS.md) for verifiable public contributions. Only real issues and pull requests are recorded, and a pull request is marked merged only after the upstream repository confirms it.
-
-## Disclaimer
-
-This repository is for software development and research. Backtests and historical analyses have limitations and do not predict future performance. Nothing here is investment advice.
+Historical backtests are not predictions or trading recommendations. No live-trading capability or verified strategy performance is claimed here. Do not use this repository as investment advice.
 

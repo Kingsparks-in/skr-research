@@ -1,19 +1,7 @@
-# Contribution log
+# External contributions
 
-This is a factual record, not a planned-activity list. Add an entry only when there is a public link to verify it.
+This log is for verifiable contributions to other public projects. Work on SKR Research itself is visible in this repository's commit history and pull requests.
 
-## Merged pull requests
+No external pull requests are recorded yet. When one exists, link the actual PR and state whether it is open or merged; do not count a draft or unmerged PR as a merged contribution.
 
-_No merged contributions recorded yet._
-
-Use this format:
-
-- `YYYY-MM-DD` — [owner/repo#123](https://github.com/owner/repo/pull/123) — short summary — **merged**
-
-## Open pull requests
-
-_Add only after opening a real pull request; update the entry when its status changes._
-
-## Research notes
-
-_Add dated notes with links to primary sources, clearly distinguishing findings from hypotheses._
+Our project research lives in [research/](research/).
